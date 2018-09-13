@@ -1,1 +1,2 @@
-Welcome to the plugin-sourcemod wiki!
+
+Plugin SOURCEMOD do Sklepu SMS, który umożliwia dokonywanie zakupow z serwera.
