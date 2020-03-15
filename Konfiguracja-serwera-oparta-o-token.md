@@ -14,9 +14,9 @@ shopsms_token "unikalny-token-serwera"
 shopsms_url "https://przykladowy-adres-sklepu.pl"
 ```
 
-Shop URL address - należy podać pełny adres URL naszego sklepu np. `https://sklep.sklep-sms.pl`
+`shopsms_url` - należy podać pełny adres URL naszego sklepu np. `https://sklep.sklep-sms.pl`
 
-Server token - można wygenerować w zakładce **Serwery** w ACP. Przy danym serwerze należy rozwinąć listę akcji, a następnie wybrać opcję **Wygeneruj nowy token**. Przykładowy token: `deb1431060a0241525f3734e865b2650`
+`shopsms_token` - można wygenerować w zakładce **Serwery** w ACP. Przy danym serwerze należy rozwinąć listę akcji, a następnie wybrać opcję **Wygeneruj nowy token**. Przykładowy token: `deb1431060a0241525f3734e865b2650`
 
 ---
 
