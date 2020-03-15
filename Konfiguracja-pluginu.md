@@ -1,4 +1,4 @@
-Edytujemy plik: `csgo/cfg/sourcemod/shopsms.cfg`
+Wyedeytuj plik: `csgo/cfg/sourcemod/shopsms.cfg`
     
 |Pole|Wartość|
 |-|-|
